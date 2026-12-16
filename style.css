@@ -1,0 +1,34 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4ef;color:#191817;font:16px/1.6 system-ui,sans-serif}
+header{background:#191817;color:white;border-bottom:7px solid #ec3029}
+header div,main{max-width:850px;margin:auto;padding:26px 5%}
+@media(min-width:850px){header div,main{padding:32px}}
+header b,small,footer{font-size:12px;letter-spacing:.06em}
+h1{font-size:clamp(20px,7vw,60px);letter-spacing:-.05em;margin:0;font-weight:1000}
+nav,section,.bar,summary{display:flex;align-items:center;gap:10px}
+button,select{font:inherit;font-weight:bold;padding:10px 5px;border:1px solid #191817;background:white;color:inherit;cursor:pointer;min-width:0;flex:1}
+button[aria-pressed=true]{background:#191817;color:white}
+section{margin:14px 0 26px}
+details{background:white;border-top:3px solid;margin-bottom:16px;padding:16px}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'＋';margin-left:auto}
+details[open] summary:after{content:'−'}
+time{flex:none;text-align:center;border-right:1px dashed #bbb;padding-right:12px}
+time strong{display:block;font:bold clamp(25px,5vw,38px)/1.2 Arial;letter-spacing:-.06em}
+h3{margin:5px 0;font-size:17px;line-height:1.4}
+.tag{border-left:5px solid var(--color);padding-left:6px;font-size:13px;font-weight:bold;margin-right:6px}
+.info{border-top:1px dashed #bbb;margin-top:14px;padding-top:14px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;margin:16px 0}
+.grid button{padding:6px 0;font-size:14px;border:1px solid #ddd}
+.grid small{display:block;font-size:10px;min-height:16px;overflow-wrap:anywhere}
+.grid [aria-current=date]{box-shadow:inset 0 0 0 2px #d42923}
+.grid .live{background:#be201b;color:white;font-weight:bold}
+.grid [aria-pressed=true]{background:#191817}
+.bar button{flex:none;padding:6px 10px}
+.bar strong{margin-right:auto}
+footer{border-top:1px solid;margin-top:36px;padding:16px 0}
+#notice{margin:0 0 14px;color:#a01d17;font-weight:bold;font-size:14px}
+
+.tag{display:inline-block;max-width:100%}
+.description{white-space:pre-line;margin-bottom:8px}

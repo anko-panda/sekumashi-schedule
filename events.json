@@ -1,0 +1,92 @@
+{
+  "updated_at": "2026-12-16T12:28:27.396Z",
+  "events": [
+    {
+      "event_date": "2026-12-17",
+      "artist_ids": [
+        "kondo"
+      ],
+      "title": "LUNADYNAMO カレーとハンドベル3",
+      "venue": "ハハハ八王子",
+      "prefecture": "東京都",
+      "open_time": "18:00",
+      "start_time": "19:30",
+      "ticket_price": "前売2,000円＋1ドリンク",
+      "ticket_url": "https://tiget.net/events/534545",
+      "source_url": null,
+      "status": "scheduled",
+      "description": "",
+      "last_verified_at": null
+    },
+    {
+      "event_date": "2027-01-05",
+      "artist_ids": [
+        "morita",
+        "ogata",
+        "kondo"
+      ],
+      "title": "素人料理おが田 謹賀新年!! おがおがスペシャル",
+      "venue": "KOBE 太陽と虎",
+      "prefecture": "兵庫県",
+      "open_time": "18:00",
+      "start_time": "18:30",
+      "ticket_price": "前売2,500円／当日3,000円",
+      "ticket_url": null,
+      "source_url": null,
+      "status": "scheduled",
+      "description": "出演　森田剛史、寺山リウジ、藤本友己、後藤タカヒロ\nO.A.　ケンオガタ\nフード　素人料理おが田、いんどくん（近藤潔）",
+      "last_verified_at": null
+    },
+    {
+      "event_date": "2027-02-14",
+      "artist_ids": [
+        "morita"
+      ],
+      "title": "じゃっくと森田の沖縄ツアー2027",
+      "venue": "AZAT FANFARE",
+      "prefecture": "沖縄県",
+      "open_time": null,
+      "start_time": null,
+      "ticket_price": null,
+      "ticket_url": null,
+      "source_url": null,
+      "status": "scheduled",
+      "description": "共演　イヌガヨじゃっく",
+      "last_verified_at": null
+    },
+    {
+      "event_date": "2027-02-15",
+      "artist_ids": [
+        "morita"
+      ],
+      "title": "じゃっくと森田の沖縄ツアー2027",
+      "venue": "浦添GROOVE",
+      "prefecture": "沖縄県",
+      "open_time": null,
+      "start_time": null,
+      "ticket_price": null,
+      "ticket_url": null,
+      "source_url": null,
+      "status": "scheduled",
+      "description": "共演　イヌガヨじゃっく",
+      "last_verified_at": null
+    },
+    {
+      "event_date": "2027-02-16",
+      "artist_ids": [
+        "morita"
+      ],
+      "title": "じゃっくと森田の沖縄ツアー2027",
+      "venue": "那覇Bar寿来",
+      "prefecture": "沖縄県",
+      "open_time": null,
+      "start_time": null,
+      "ticket_price": null,
+      "ticket_url": null,
+      "source_url": null,
+      "status": "scheduled",
+      "description": "共演　イヌガヨじゃっく",
+      "last_verified_at": null
+    }
+  ]
+}
