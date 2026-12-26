@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:24:30.894Z",
+  "updated_at": "2026-12-26T10:26:03.581Z",
   "events": [
     {
       "event_date": "2026-12-17",
@@ -121,6 +121,23 @@
       "status": "scheduled",
       "description": "",
       "last_verified_at": "2026-12-21T14:24:30.537Z"
+    },
+    {
+      "event_date": "2027-03-19",
+      "artist_ids": [
+        "morita"
+      ],
+      "title": "弾き語り音泉~iiieの湯~",
+      "venue": "大阪・心斎橋iiie",
+      "prefecture": "大阪府",
+      "open_time": "18:30",
+      "start_time": "19:00",
+      "ticket_price": "3,500円 [前方自由席+後方立見] ドリンク代別・税込",
+      "ticket_url": null,
+      "source_url": null,
+      "status": "scheduled",
+      "description": "",
+      "last_verified_at": "2026-12-26T10:26:03.449Z"
     }
   ]
 }
