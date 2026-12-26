@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:13:20.292Z",
+  "updated_at": "2026-12-26T14:21:04.045Z",
   "events": [
     {
       "event_date": "2026-12-17",
@@ -49,10 +49,10 @@
       "start_time": null,
       "ticket_price": null,
       "ticket_url": null,
-      "source_url": null,
+      "source_url": "https://x.com/sekumasi/status/2131257119009906752",
       "status": "scheduled",
       "description": "共演　イヌガヨじゃっく",
-      "last_verified_at": null
+      "last_verified_at": "2026-12-26T14:21:03.903Z"
     },
     {
       "event_date": "2027-02-15",
@@ -66,10 +66,10 @@
       "start_time": null,
       "ticket_price": null,
       "ticket_url": null,
-      "source_url": null,
+      "source_url": "https://x.com/sekumasi/status/2131257119009906752",
       "status": "scheduled",
       "description": "共演　イヌガヨじゃっく",
-      "last_verified_at": null
+      "last_verified_at": "2026-12-26T14:21:03.905Z"
     },
     {
       "event_date": "2027-02-16",
@@ -83,10 +83,10 @@
       "start_time": null,
       "ticket_price": null,
       "ticket_url": null,
-      "source_url": null,
+      "source_url": "https://x.com/sekumasi/status/2131257119009906752",
       "status": "scheduled",
       "description": "共演　イヌガヨじゃっく",
-      "last_verified_at": null
+      "last_verified_at": "2026-12-26T14:21:03.906Z"
     },
     {
       "event_date": "2027-01-30",
