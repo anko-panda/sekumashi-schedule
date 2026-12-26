@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:26:03.581Z",
+  "updated_at": "2026-12-26T14:11:03.747Z",
   "events": [
     {
       "event_date": "2026-12-17",
@@ -100,10 +100,10 @@
       "start_time": null,
       "ticket_price": null,
       "ticket_url": null,
-      "source_url": null,
+      "source_url": "https://x.com/sekumasi_konbot/status/2134973135577595993",
       "status": "scheduled",
       "description": "",
-      "last_verified_at": "2026-12-21T14:24:30.537Z"
+      "last_verified_at": "2026-12-26T14:11:03.571Z"
     },
     {
       "event_date": "2027-02-08",
@@ -134,10 +134,10 @@
       "start_time": "19:00",
       "ticket_price": "3,500円 [前方自由席+後方立見] ドリンク代別・税込",
       "ticket_url": null,
-      "source_url": null,
+      "source_url": "https://x.com/shimizuonsen/status/2136748861918150796",
       "status": "scheduled",
       "description": "",
-      "last_verified_at": "2026-12-26T10:26:03.449Z"
+      "last_verified_at": "2026-12-26T14:11:03.575Z"
     }
   ]
 }
