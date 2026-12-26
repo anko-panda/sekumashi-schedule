@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:11:03.747Z",
+  "updated_at": "2026-12-26T14:13:20.292Z",
   "events": [
     {
       "event_date": "2026-12-17",
@@ -117,10 +117,10 @@
       "start_time": "19:00",
       "ticket_price": "¥4000(+1D) ※子供、学生は半額",
       "ticket_url": null,
-      "source_url": null,
+      "source_url": "https://x.com/sekumasi/status/2134952465304785339",
       "status": "scheduled",
       "description": "",
-      "last_verified_at": "2026-12-21T14:24:30.537Z"
+      "last_verified_at": "2026-12-26T14:13:19.763Z"
     },
     {
       "event_date": "2027-03-19",
