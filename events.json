@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:21:04.045Z",
+  "updated_at": "2026-12-31T12:36:11.809Z",
   "events": [
     {
       "event_date": "2026-12-17",
@@ -138,6 +138,23 @@
       "status": "scheduled",
       "description": "",
       "last_verified_at": "2026-12-26T14:11:03.575Z"
+    },
+    {
+      "event_date": "2027-01-19",
+      "artist_ids": [
+        "morita"
+      ],
+      "title": "太陽と虎 × Viniles Tapatíos Viniles Tapatíos 1st Anniversary 【日墨豪音楽接続〜Welcome to the Partieeees!〜】",
+      "venue": "KOBE 太陽と虎",
+      "prefecture": "兵庫県",
+      "open_time": "18:00",
+      "start_time": "18:30",
+      "ticket_price": "前売2,800円＋1ドリンク600円／当日未定",
+      "ticket_url": null,
+      "source_url": null,
+      "status": "scheduled",
+      "description": "",
+      "last_verified_at": "2026-12-31T12:36:10.678Z"
     }
   ]
 }
